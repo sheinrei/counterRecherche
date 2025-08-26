@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Compteur de recherches Google",
+  "version": "1.0",
+  "description": "Compte le nombre de recherches Google par jour",
+  "permissions": ["storage", "tabs", "webNavigation"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "host_permissions": [
+  "https://www.google.com/*",
+  "https://www.google.fr/*"
+]
+}
